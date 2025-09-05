@@ -1,9 +1,9 @@
-import { GenerateURL } from "./components";
+import { Home } from "./pages";
 
 function App() {
   return (
     <div>
-      <GenerateURL />
+      <Home />
     </div>
   );
 }
